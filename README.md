@@ -1,4 +1,4 @@
-# 元枢 · 27 算子全量实现
+# 火斗云智AIOS · 27 算子全量实现
 
 十层拓扑下的 27 个自治内核算子的可运行实现：统一执行契约（权限闸门 → 熔断检查 → 执行 → 三层固化）、链路路由行走、全拓扑巡游自测。纯标准库零依赖。
 
@@ -71,10 +71,10 @@ Apache-2.0，详见 [LICENSE](./LICENSE)。使用与部署问题请联系售后�
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
