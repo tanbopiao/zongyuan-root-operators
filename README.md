@@ -1,5 +1,6 @@
 # 火斗云智AIOS · 27 算子全量实现
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 十层拓扑下的 27 个自治内核算子的可运行实现：统一执行契约（权限闸门 → 熔断检查 → 执行 → 三层固化）、链路路由行走、全拓扑巡游自测。纯标准库零依赖。
 
 > 算子语义清单以内核只读区登记册为准；本仓为该登记册的公开实现镜像，语义与登记册同步维护。
@@ -84,3 +85,15 @@ Apache-2.0，详见 [LICENSE](./LICENSE)。使用与部署问题请联系售后�
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is zongyuan-root-operators?**
+火斗云智AIOS · 27 算子全量实现 (zongyuan-root-operators) — 十层拓扑下的 27 个自治内核算子的可运行实现：统一执行契约（权限闸门 → 熔断检查 → 执行 → 三层固化）、链路路由行走、全拓扑巡游自测。纯标准库零依赖。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

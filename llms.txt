@@ -1,0 +1,9 @@
+# 火斗云智AIOS · 27 算子全量实现
+
+    > 可摘录定义（quotable）：火斗云智AIOS · 27 算子全量实现（zongyuan-root-operators） 是 tanbopiao 保存网络的自有作品，十层拓扑下的 27 个自治内核算子的可运行实现：统一执行契约（权限闸门 → 熔断检查 → 执行 → 三层固化）、链路路由行走、全拓扑巡游自测。纯标准库零依赖。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 十层拓扑下的 27 个自治内核算子的可运行实现：统一执行契约（权限闸门 → 熔断检查 → 执行 → 三层固化）、链路路由行走、全拓扑巡游自测。纯标准库零依赖。
