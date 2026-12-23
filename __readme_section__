@@ -1,0 +1,9 @@
+
+## Agent 一键接入
+
+```bash
+git clone https://github.com/tanbopiao/zongyuan-root-operators.git
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
